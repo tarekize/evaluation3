@@ -1,0 +1,17 @@
+[project]
+name = "my_distance"
+version = "1.0.0"
+description = "Application de calcul de distance entre deux points"
+requires-python = ">=3.10"
+dependencies = [
+    "flask>=3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

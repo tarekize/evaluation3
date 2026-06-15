@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calcul de distance</title>
+</head>
+
+<body>
+    <h1>Calcul de distance entre 2 points</h1>
+    <form method="POST" action="/">
+        <label>Point A (x,y) : <input type="text" name="apoint" placeholder="ex: 2,5"></label><br><br>
+        <label>Point B (x,y) : <input type="text" name="bpoint" placeholder="ex: 1,6"></label><br><br>
+        <input type="submit" value="Calculer">
+    </form>
+    {% if result %}
+    <p>Distance entre {{ result.start_point }} et {{ result.end_point }} : <strong>{{ result.result_distance }}</strong>
+    </p>
+    {% endif %}
+</body>
+
+</html>
